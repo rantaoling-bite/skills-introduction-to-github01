@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\caption{Visual quality and robustness. Left block: plaintext versus ciphertext. Right blocks: PSNR (dB) of the recovered plaintext after the ciphertext is corrupted (Gaussian variance as a fraction of $255^2$; salt-and-pepper density).}
+\label{tab:psnr}
+\small
+\begin{tabular}{lc|ccc|ccc}
+\toprule
+ & Plain vs.\ cipher & \multicolumn{3}{c|}{Gaussian} & \multicolumn{3}{c}{Salt \& pepper} \\
+Image & PSNR / SSIM & 0.005 & 0.010 & 0.020 & 0.05 & 0.10 & 0.20 \\
+\midrule
+Baboon & 8.78 / 0.0221 & 16.10 & 14.86 & 13.64 & 21.76 & 18.79 & 15.76 \\
+Peppers & 8.06 / 0.0205 & 15.43 & 14.08 & 12.83 & 21.05 & 18.09 & 15.03 \\
+Lena & 8.61 / 0.0231 & 13.26 & 11.99 & 10.84 & 21.62 & 18.61 & 15.58 \\
+\bottomrule
+\end{tabular}
+\end{table}

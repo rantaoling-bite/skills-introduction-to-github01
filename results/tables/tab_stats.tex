@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Statistical randomness of the ciphertext. $\chi^2$ uniformity test of the histogram (255 d.o.f.; 5\% critical value $293.25$), and four NIST SP~800-22 tests on the complete ciphertext bit stream ($8\times512^2\times3$ bits). Entries below the double rule are acceptance $p$-values; $p>0.01$ passes.}
+\label{tab:stats}
+\small
+\begin{tabular}{lccccccc}
+\toprule
+Image & $\chi^2_R$ & $\chi^2_G$ & $\chi^2_B$ & Frequency & Runs & Block freq. & ApEn \\
+\midrule
+Baboon & 271.20 & 255.99 & 272.00 & 0.5970 & 0.7760 & 0.4067 & 0.0938 \\
+Peppers & 243.72 & 246.79 & 226.13 & 0.4652 & 0.6964 & 0.3644 & 0.5334 \\
+Lena & 217.56 & 268.69 & 231.89 & 0.3562 & 0.7117 & 0.5539 & 0.8606 \\
+\midrule
+Pass criterion & \multicolumn{7}{c}{$\chi^2<293.25$; all NIST $p>0.01$ \quad (all satisfied)} \\
+\bottomrule
+\end{tabular}
+\end{table}

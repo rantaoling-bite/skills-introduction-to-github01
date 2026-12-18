@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Measured cost of the classical reference implementation for $512\times512$ RGB images (best of five runs; Python 3.10.11, NumPy 2.2.6).}
+\label{tab:runtime}
+\small
+\begin{tabular}{lc}
+\toprule
+Item & Value \\
+\midrule
+Block size $2^w\times2^w$ & $4\times4$ \\
+Number of blocks $N_b$ & 16384 \\
+QRW lattice sites / walk length $T$ & 16384 / 138--149 \\
+Encryption time & 124.7 ms \\
+Decryption time & 122.0 ms \\
+Throughput & 6.31 MB/s \\
+\midrule
+Data qubits (24 colour + 18 position) & 42 \\
+Ancilla qubits (DNA codec, $4\times4$ block) & 18 \\
+\bottomrule
+\end{tabular}
+\end{table}

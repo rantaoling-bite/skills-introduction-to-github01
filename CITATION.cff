@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this reference implementation, please cite the accompanying manuscript."
+title: "A Provably Invertible Quantum Image Encryption Scheme Based on NEQR Representation, Key-Dependent DNA Coding and Quantum-Random-Walk Key Streams"
+authors:
+  - family-names: Ran
+    given-names: Tao-Ling
+  - family-names: Yang
+    given-names: Jia-Yan
+  - family-names: Liao
+    given-names: Chang-Geng
+version: 1.0.0
+license: MIT
+keywords:
+  - image encryption
+  - NEQR
+  - DNA coding
+  - quantum random walk
+  - cryptography

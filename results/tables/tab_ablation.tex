@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\caption{Ablation study, means over the three test images. A pure permutation cannot change the pixel multiset: position scrambling alone is insufficient.}
+\label{tab:ablation}
+\small
+\begin{tabular}{lcccc}
+\toprule
+Variant & Entropy & NPCR (\%) & UACI (\%) & mean $|r|$ \\
+\midrule
+Permutation only (QRW) & 7.4047 & 99.27 & 22.90 & 0.6325 \\
+DNA + keystream only & 7.9993 & 99.62 & 33.45 & 0.0094 \\
+Full scheme & 7.9993 & 99.61 & 33.46 & 0.0074 \\
+\bottomrule
+\end{tabular}
+\end{table}
